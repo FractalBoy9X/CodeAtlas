@@ -1,0 +1,3 @@
+jedi==0.20.1
+parso==0.8.7
+Pygments==2.19.2

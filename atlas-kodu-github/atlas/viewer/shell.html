@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="generator" content="Atlas kodu v1"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Atlas kodu</title><style>__STYLE__</style></head><body>
+<header><div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="31" height="31" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 12 13-7 13 7-13 7zM3 17l13 7 13-7M3 22l13 7 13-7"/></svg><strong>Atlas kodu</strong></div><span class="divider"></span><span id="project"></span><span class="offline">Offline</span></header>
+<main><aside><section class="intro"><p class="eyebrow">O projekcie</p><h1 id="name"></h1><p id="intro"></p><button class="textlink" id="basis">Źródła opisu</button></section>
+<nav aria-label="Eksploruj projekt"><button id="stories" aria-pressed="true">Przewodnik</button><button id="files" aria-pressed="false">Pliki</button></nav>
+<div id="browse"></div><footer id="revision"></footer></aside>
+<section id="workspace" aria-label="Mapa projektu i inspektor">
+<div class="mapbar">
+  <div class="map-heading"><h2 id="viewTitle">Mapa 3D</h2><p id="counts"></p></div>
+  <div class="maptools">
+    <fieldset class="segments" id="viewMode"><legend class="sr-only">Widok projektu</legend>
+      <label><input type="radio" name="map-view" id="viewScene" checked><span>Mapa 3D</span></label>
+      <label><input type="radio" name="map-view" id="viewFolders"><span>Katalogi</span></label>
+    </fieldset>
+    <fieldset class="segments"><legend class="sr-only">Układ ekranu</legend>
+      <label><input type="radio" name="screen-layout" id="screenInterface" checked><span>Z interfejsem</span></label>
+      <label><input type="radio" name="screen-layout" id="screenFull"><span>Cały ekran</span></label>
+    </fieldset>
+    <button id="legendButton" aria-expanded="false" aria-controls="legend">Legenda</button>
+  </div>
+  <div id="legend" hidden></div>
+</div>
+<div id="mapContext">
+  <span id="scopeLabel" aria-live="polite"></span>
+  <button id="focusFolder" hidden></button>
+  <div class="camera-tools">
+    <button id="linksButton" aria-pressed="true">Połączenia</button>
+    <button id="callsButton" aria-pressed="false" title="Pokaż także wywołania funkcji">Wywołania</button>
+    <button id="zoomOut" aria-label="Pomniejsz mapę">−</button>
+    <button id="zoomIn" aria-label="Powiększ mapę">+</button>
+    <button id="fitScene">Dopasuj</button>
+  </div>
+</div>
+<div id="sceneStage">
+  <canvas id="sceneCanvas" tabindex="0" aria-label="Mapa 3D. Przeciągnij lub użyj strzałek, by przesunąć mapę. Zmień skalę klawiszami plus i minus."></canvas>
+  <div id="mapLabels" aria-label="Katalogi na mapie"></div>
+  <div id="mapTip" hidden></div>
+</div>
+<div id="mapScroll" tabindex="0" aria-label="Katalogi projektu" hidden><div id="map"></div></div>
+<section id="detail" hidden aria-label="Szczegóły zaznaczenia"><div class="detailhead"><div><p class="eyebrow" id="detailKind"></p><h2 id="detailTitle"></h2></div><button id="close" aria-label="Zamknij inspektor">×</button></div><div id="detailBody"></div></section>
+</section></main><script type="application/json" id="dataset">__DATA__</script><script>__SCENE__</script><script>__APP__</script></body></html>
